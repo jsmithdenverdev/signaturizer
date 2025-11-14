@@ -1,0 +1,18 @@
+@import "tailwindcss";
+
+/* Custom base styles */
+@layer base {
+  body {
+    @apply antialiased;
+  }
+}
+
+/* Custom component styles */
+@layer components {
+  /* Add custom component classes here */
+}
+
+/* Custom utility styles */
+@layer utilities {
+  /* Add custom utility classes here */
+}
